@@ -1,0 +1,21 @@
+﻿# Task 017 - Answer
+
+- 질문: "진행해줘"
+- 실행 전 확인:
+  - Task 017 목적(운영 health check 문서화)과 기존 종료 점검 문서 세트 범위 확인
+  - 운영 중 누락 가능 지점(경로 불일치, 규칙 충돌, 포인터 불일치) 식별
+- 실행 내용:
+  - `context/tasks/task-017.md` 생성 및 DONE 처리
+  - `context/docs/result/task-close-health-check.md` 생성
+  - `context/docs/answer/task-017-answer.md` 생성
+  - `context/docs/result/task-017-result.md` 생성
+  - `context/context.md` 업데이트
+  - `context/summary.md` 업데이트
+- health check 설계 결과:
+  - 최소 점검 5개 영역(Core Docs, Policy, Navigation, Workflow, Pointer) 정의
+  - PASS/FAIL 기록 템플릿 및 FAIL 처리 규칙 포함
+- decisions/pitfalls 검토 결과:
+  - 신규 의사결정/실수 기록 추가 없음
+- 판단 근거:
+  - Task 017 Objective(최소 운영 health check 문서화) 충족
+  - NORMAL Phase Mandatory Flow(answer/result/summary) 및 DoD 충족

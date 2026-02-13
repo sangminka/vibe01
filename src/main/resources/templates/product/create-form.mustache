@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Product</title>
+</head>
+<body>
+<h1>Create Product</h1>
+
+<form method="post" action="/products/create">
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" value="{{model.name}}">
+
+    <label for="price">Price</label>
+    <input id="price" name="price" type="number" value="{{model.price}}">
+
+    <label for="stock">Stock</label>
+    <input id="stock" name="stock" type="number" value="{{model.stock}}">
+
+    <button type="submit">Create</button>
+</form>
+
+<a href="/products">Back to list</a>
+</body>
+</html>

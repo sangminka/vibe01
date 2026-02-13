@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+</head>
+<body>
+<h1>Products</h1>
+
+<a href="/products/create-form">Create Product</a>
+
+<ul>
+    {{#models}}
+    <li>
+        <a href="/products/{{id}}">{{name}}</a>
+        - price: {{price}}, stock: {{stock}}
+    </li>
+    {{/models}}
+</ul>
+</body>
+</html>

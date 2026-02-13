@@ -1,0 +1,24 @@
+﻿# Task 007 - Answer
+
+- 질문: "실행해줘"
+- 실행 전 확인:
+  - `task-007` Input 문서와 `task-close-checklist` 기존 항목을 대조해 실행 가능성/중복/누락 검토
+- 점검 결과:
+  - 기존 7개 항목은 핵심 종료 조건을 충족함
+  - 실전 적용 시 "입력 문서 검토 여부"와 "Execution Notes 기록 여부"가 별도 항목으로 있으면 재현성이 높아짐
+- 체크리스트 보완:
+  - 항목 1: Input 문서 검토 완료 추가
+  - 항목 8: Execution Notes 기록 완료 추가
+  - 기존 항목 번호 재정렬(총 9개 항목)
+- 실행 내용:
+  - `context/docs/result/task-close-checklist.md` 갱신
+  - `context/docs/answer/task-007-answer.md` 생성
+  - `context/docs/result/task-007-result.md` 생성
+  - `context/context.md` 업데이트
+  - `context/summary.md` 업데이트
+  - `context/tasks/task-007.md` 상태 DONE 처리
+- decisions/pitfalls 검토 결과:
+  - 신규 기록 추가 없음 (기존 교훈을 체크리스트 보완 항목으로 반영)
+- 판단 근거:
+  - Task 007 Objective(체크리스트 실전 적용 검증 및 보완 문서화) 충족
+  - NORMAL Phase Mandatory Flow(answer/result/summary) 및 DoD 충족

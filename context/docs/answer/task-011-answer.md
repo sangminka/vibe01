@@ -1,0 +1,21 @@
+﻿# Task 011 - Answer
+
+- 질문: "진행해줘"
+- 실행 전 확인:
+  - `summary/context` Next 포인터 기준으로 Task 011 수행
+  - `task-close-audit-template` 실제 적용 가능성(항목 완결성/판정 명확성) 점검
+- 실행 내용:
+  - `context/tasks/task-011.md` 생성 및 DONE 처리
+  - `context/docs/answer/task-011-answer.md` 생성
+  - `context/docs/result/task-011-result.md` 생성
+  - `context/docs/result/task-close-audit-template.md` 갱신
+  - `context/context.md` 업데이트
+  - `context/summary.md` 업데이트
+- 검증/보완 결과:
+  - 템플릿은 실효성 있음
+  - 최종 판정 누락 방지를 위해 `Overall Verdict` 섹션 추가
+- decisions/pitfalls 검토 결과:
+  - 신규 의사결정/실수 기록 추가 없음
+- 판단 근거:
+  - Task 011 Objective(감사 템플릿 실효성 검증 및 적용 기준 확정) 충족
+  - NORMAL Phase Mandatory Flow(answer/result/summary) 및 DoD 충족

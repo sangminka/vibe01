@@ -1,0 +1,22 @@
+# Task 030 - Answer
+
+- 질문: "해줘"
+- 선행 조치:
+  - `context/tasks/task-030.md`를 먼저 기록
+- 적용 기준:
+  - `context/standards/controller.md`의 메서드명/URL 매핑 규칙
+- 실행 내용:
+  - `ProductController` 메서드명 변경
+    - `findAll` -> `list`
+    - `findById` -> `detail`
+    - `newForm` -> `createForm`
+  - 생성 라우트 변경
+    - `GET /products/new` -> `GET /products/create-form`
+    - `POST /products` -> `POST /products/create`
+  - 템플릿 동기화
+    - `list.mustache` 생성 링크 변경
+    - `create-form.mustache` 폼 action 변경
+- 검증:
+  - `./gradlew test` 통과
+- decisions/pitfalls 검토 결과:
+  - 신규 기록 없음

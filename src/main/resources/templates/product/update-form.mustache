@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Product</title>
+</head>
+<body>
+<h1>Update Product</h1>
+
+<p>Id: {{model.id}}</p>
+<p>Name: {{model.name}}</p>
+
+<form method="post" action="/products/{{model.id}}/update">
+    <label for="price">Price</label>
+    <input id="price" name="price" type="number" value="{{model.price}}">
+
+    <label for="stock">Stock</label>
+    <input id="stock" name="stock" type="number" value="{{model.stock}}">
+
+    <button type="submit">Update</button>
+</form>
+
+<a href="/products/{{model.id}}">Back to detail</a>
+</body>
+</html>
